@@ -44,9 +44,9 @@ J’aime transformer des processus métier complexes en systèmes documentés, m
 ### FidApp — SaaS de fidélité digitale
 Plateforme de fidélité par QR code, avec quatre applications déployées. Écosystème livré en **React, Node.js, PostgreSQL, Prisma**.
 
-- [`fidapp-client`](https://github.com/meziania/fidapp-client) — application client, scan QR et fidélité
-- [`fidapp-dashboard`](https://github.com/meziania/fidapp-dashboard) — tableau de bord commerçant
-- [`fidapp-admin`](https://github.com/meziania/fidapp-admin) — panneau administration
+- Application client — PWA, scan QR et fidélité
+- Tableau de bord commerçant
+- Panneau d’administration
 - API REST + gestion des utilisateurs + services associés
 
 ### Moqawil / SOAITRAV — ERP pour le BTP
