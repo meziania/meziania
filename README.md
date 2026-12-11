@@ -1,4 +1,4 @@
-﻿# Abderrahmane Meziani
+# Abderrahmane Meziani
 
 **Élève ingénieur en 5e année, génie logiciel — EMSI Casablanca**  
 Cycle ingénieur en **Développement Digital & Systèmes d'Information (DDSI)**.  
@@ -85,7 +85,6 @@ Site personnel et présentation des projets. [Code](https://github.com/meziania/
 ## 📫 Contact
 
 - Email : [a.meziani.dev@gmail.com](mailto:a.meziani.dev@gmail.com)
-- LinkedIn : [abderrahmane-meziani](https://www.linkedin.com/in/abderrahmane-meziani-929b8a26b)
+- LinkedIn : [abderrahmane-meziani-929b8a26b](https://www.linkedin.com/in/abderrahmane-meziani-929b8a26b)
 - Portfolio : [portfolio-nine-lime-dre0zfu2cv.vercel.app](https://portfolio-nine-lime-dre0zfu2cv.vercel.app)
 - Phone : +212 6 99 25 42 47
-
